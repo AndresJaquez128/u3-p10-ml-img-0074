@@ -1,0 +1,13 @@
+Llamada_ID,Jitter_ms,Perdida_Paquetes_Pct,Etiqueta,Prediccion_Final,Calidad_Final
+CALL-001,8,0.2,1,1,Audio HD (Llamada Clara)
+CALL-002,12,0.5,1,1,Audio HD (Llamada Clara)
+CALL-003,95,14.0,0,0,Cortes / Congestión
+CALL-004,110,18.0,0,0,Cortes / Congestión
+CALL-005,9,0.3,-1,1,Audio HD (Llamada Clara)
+CALL-006,10,0.1,-1,1,Audio HD (Llamada Clara)
+CALL-007,14,0.4,-1,1,Audio HD (Llamada Clara)
+CALL-008,7,0.2,-1,1,Audio HD (Llamada Clara)
+CALL-009,100,15.0,-1,0,Cortes / Congestión
+CALL-010,120,19.0,-1,0,Cortes / Congestión
+CALL-011,90,12.0,-1,0,Cortes / Congestión
+CALL-012,105,16.0,-1,0,Cortes / Congestión
